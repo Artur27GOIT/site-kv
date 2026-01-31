@@ -1,0 +1,120 @@
+/* ===========================
+   FEED PAGE (index.css)
+   Стилі під твої HTML-класи
+   =========================== */
+
+/* Контейнер стрічки */
+.container-feed {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Форма створення поста */
+.label-post {
+  display: block;
+  width: 100%;
+}
+
+.input-post {
+  width: 100%;
+  resize: none;
+  padding: 12px;
+  border: 1px solid #c5ccd3;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+  transition: 0.2s ease;
+  display: block;
+}
+
+.input-post:focus {
+  border-color: #4a76a8;
+  box-shadow: 0 0 4px rgba(74, 118, 168, 0.4);
+  outline: none;
+}
+
+.btn-post {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #4a76a8;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.btn-post:hover {
+  background: #5b88c3;
+  transform: translateY(-1px);
+}
+
+/* Карта поста */
+.container-card {
+  background: #fff;
+  border: 1px solid #d3d9de;
+  border-radius: 4px;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.4s ease;
+}
+
+.text-post {
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+}
+
+/* Футер поста */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.span-like {
+  font-weight: bold;
+  color: #4a76a8;
+}
+
+.btn-like {
+  width: 20px;
+  height: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.btn-like:hover {
+  transform: scale(1.2);
+}
+
+.btn-delete-post {
+  background: #e64646;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-delete-post:hover {
+  background: #ff5c5c;
+  transform: scale(1.1);
+}
+
+/* Анімація */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

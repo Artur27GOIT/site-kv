@@ -1,0 +1,191 @@
+/* ===========================
+   PROFILE PAGE (profile.css)
+   Стилі тільки для сторінки профілю
+   =========================== */
+
+.profile-page {
+  flex: 1;
+  padding: 20px;
+}
+
+/* ====== HEADER ====== */
+.profile-header {
+  display: flex;
+  background: #fff;
+  border: 1px solid #d3d9de;
+  border-radius: 4px;
+  padding: 20px;
+  gap: 20px;
+  animation: fadeInProfile 0.4s ease;
+}
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 4px;
+  border: 1px solid #c5ccd3;
+  object-fit: cover;
+  background: #fff;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-name {
+  margin: 0;
+  font-size: 24px;
+  color: #2c2d2e;
+}
+
+.profile-status {
+  margin: 5px 0 10px 0;
+  color: #4a76a8;
+  font-weight: bold;
+}
+
+.profile-details {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+  font-size: 14px;
+}
+
+.profile-details li {
+  margin-bottom: 4px;
+}
+
+/* Кнопка редагування */
+.btn-edit-profile {
+  padding: 8px 16px;
+  background: #4a76a8;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.btn-edit-profile:hover {
+  background: #5b88c3;
+  transform: translateY(-1px);
+}
+
+/* ====== POSTS ====== */
+.profile-wall-title {
+  margin-top: 25px;
+  font-size: 18px;
+  color: #2c2d2e;
+}
+
+.profile-post-form {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-post-input {
+  width: 100%;
+  resize: none;
+  padding: 12px;
+  border: 1px solid #c5ccd3;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.profile-post-input:focus {
+  border-color: #4a76a8;
+  box-shadow: 0 0 4px rgba(74, 118, 168, 0.4);
+  outline: none;
+}
+
+.btn-post {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #4a76a8;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.btn-post:hover {
+  background: #5b88c3;
+  transform: translateY(-1px);
+}
+
+/* ====== POST CARD ====== */
+.profile-post-card {
+  background: #fff;
+  border: 1px solid #d3d9de;
+  border-radius: 4px;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  animation: fadeInProfile 0.4s ease;
+}
+
+.profile-post-text {
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+}
+
+/* ====== FOOTER ====== */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.span-like {
+  font-weight: bold;
+  color: #4a76a8;
+}
+
+.btn-like {
+  width: 20px;
+  height: 20px;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/1/13/Heart_icon_red_hollow.svg')
+    no-repeat center/contain;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-like:hover {
+  transform: scale(1.2);
+}
+
+.btn-delete-post {
+  background: #e64646;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-delete-post:hover {
+  background: #ff5c5c;
+  transform: scale(1.1);
+}
+
+/* ====== ANIMATIONS ====== */
+@keyframes fadeInProfile {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

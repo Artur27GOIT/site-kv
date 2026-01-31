@@ -1,0 +1,73 @@
+/* ===========================
+   GLOBAL STYLES (style.css)
+   Базові стилі для всього сайту
+   =========================== */
+
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== BODY ====== */
+body {
+  font-family: 'Tahoma', sans-serif;
+  background: #e7eaf0;
+  color: #2c2d2e;
+  line-height: 1.4;
+}
+
+/* ====== MAIN LAYOUT ====== */
+main {
+  padding-top: 20px;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ====== GLOBAL LINKS ====== */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ====== GLOBAL BUTTON STYLE ====== */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ====== SCROLLBAR (modern touch) ====== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #dfe3e8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7c0cc;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa4b3;
+}
+
+/* ====== GLOBAL ANIMATION (fade) ====== */
+@keyframes fadeGlobal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

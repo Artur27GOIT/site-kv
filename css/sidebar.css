@@ -1,0 +1,94 @@
+/* ===========================
+   SIDEBAR (оригінальні класи)
+   =========================== */
+
+.sidebar {
+  width: 200px;
+  background: #f7f8fa;
+  border-right: 1px solid #d3d9de;
+  padding: 15px 0;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  animation: sidebarFade 0.35s ease;
+}
+
+/* Аватарка */
+.sidebar-img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #d3d9de;
+  margin-bottom: 15px;
+}
+
+.sidebar-img img {
+  width: 80px;
+  height: 80px;
+  border-radius: 4px;
+  border: 1px solid #c5ccd3;
+  object-fit: cover;
+  background: #fff;
+  transition: 0.25s ease;
+}
+
+.sidebar-img img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 6px rgba(74, 118, 168, 0.4);
+}
+
+.sidebar-username {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #2c2d2e;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.sidebar-username:hover {
+  color: #4a76a8;
+}
+
+/* Навігація */
+.sidebar-nav {
+  margin-top: 10px;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-link a {
+  display: block;
+  padding: 10px 20px;
+  color: #2c2d2e;
+  text-decoration: none;
+  font-size: 14px;
+  border-left: 3px solid transparent;
+  transition: 0.2s ease;
+}
+
+.sidebar-link a:hover {
+  background: #e1e5eb;
+  border-left: 3px solid #4a76a8;
+  color: #4a76a8;
+  transform: translateX(3px);
+}
+
+/* Анімація */
+@keyframes sidebarFade {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feed</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+
+  <body>
+    <main>
+      <div class="container">
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+          <div class="sidebar-img">
+            <a href="pages/profile.html">
+              <img
+                src="https://avatanplus.com/files/photos/original/5960a519cf6b915d2184ecfa.png"
+                alt="avatar"
+              />
+            </a>
+            <span class="sidebar-username">Furman Artur</span>
+          </div>
+
+          <nav class="sidebar-nav">
+            <ul class="sidebar-list">
+              <li class="sidebar-link"><a href="index.html">Feed</a></li>
+              <li class="sidebar-link">
+                <a href="pages/profile.html">Profile</a>
+              </li>
+              <li class="sidebar-link">
+                <a href="pages/friends.html">Friends</a>
+              </li>
+              <li class="sidebar-link"><a href="#">Messages</a></li>
+              <li class="sidebar-link"><a href="#">Photos</a></li>
+              <li class="sidebar-link"><a href="#">Video</a></li>
+              <li class="sidebar-link"><a href="#">Music</a></li>
+              <li class="sidebar-link"><a href="#">Groups</a></li>
+              <li class="sidebar-link"><a href="#">Game</a></li>
+              <li class="sidebar-link"><a href="#">Settings</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- FEED -->
+        <div class="container-feed">
+          <form>
+            <label class="label-post">
+              <textarea
+                class="input-post"
+                placeholder="Create a new post"
+                rows="5"
+              ></textarea>
+            </label>
+            <button type="submit" class="btn-post">Add post</button>
+          </form>
+
+          <div class="container-card">
+            <p class="text-post">
+              Це мій перший пост який я створив через HTML для того аби побачити
+              приблизно як буде виглядати карта
+            </p>
+
+            <div class="card-footer">
+              <span>
+                <span class="span-like" style="margin-right: 10px">0</span>
+                <button class="btn-like">❤️</button>
+              </span>
+              <button class="btn-delete-post">X</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="js/render-post.js"></script>
+  </body>
+</html>

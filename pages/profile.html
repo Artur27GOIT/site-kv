@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link rel="stylesheet" href="../main.css" />
+  </head>
+
+  <body>
+    <main>
+      <div class="container">
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+          <div class="sidebar-img">
+            <img
+              src="https://avatanplus.com/files/photos/original/5960a519cf6b915d2184ecfa.png"
+              alt="avatar"
+            />
+            <span class="sidebar-username">Furman Artur</span>
+          </div>
+
+          <nav class="sidebar-nav">
+            <ul class="sidebar-list">
+              <li class="sidebar-link"><a href="../index.html">Feed</a></li>
+              <li class="sidebar-link">
+                <a href="profile.html">Profile</a>
+              </li>
+              <li class="sidebar-link">
+                <a href="friends.html">Friends</a>
+              </li>
+              <li class="sidebar-link"><a href="#">Messages</a></li>
+              <li class="sidebar-link"><a href="#">Photos</a></li>
+              <li class="sidebar-link"><a href="#">Video</a></li>
+              <li class="sidebar-link"><a href="#">Music</a></li>
+              <li class="sidebar-link"><a href="#">Groups</a></li>
+              <li class="sidebar-link"><a href="#">Game</a></li>
+              <li class="sidebar-link"><a href="#">Settings</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- PROFILE PAGE -->
+        <div class="profile-page">
+          <div class="profile-header">
+            <img
+              class="profile-photo"
+              src="https://avatanplus.com/files/photos/original/5960a519cf6b915d2184ecfa.png"
+              alt="profile"
+            />
+
+            <div class="profile-info">
+              <h2 class="profile-name">Username</h2>
+              <p class="profile-status">Online</p>
+
+              <ul class="profile-details">
+                <li><strong>City:</strong> Kyiv</li>
+                <li><strong>Age:</strong> 21</li>
+                <li><strong>Relationship:</strong> Single</li>
+                <li><strong>About me:</strong> Fullstack developer</li>
+              </ul>
+
+              <button class="btn-edit-profile">Edit profile</button>
+            </div>
+          </div>
+
+          <h3 class="profile-wall-title">My posts</h3>
+
+          <form class="profile-post-form">
+            <textarea
+              class="profile-post-input"
+              placeholder="Напишіть новий пост"
+              rows="4"
+            ></textarea>
+            <button class="btn-post">Add post</button>
+          </form>
+
+          <div class="profile-post-card">
+            <p class="profile-post-text">
+              Це мій перший пост на сторінці профілю!
+            </p>
+
+            <div class="card-footer">
+              <span>
+                <span class="span-like">0</span>
+                <button class="btn-like"></button>
+              </span>
+              <button class="btn-delete-post">X</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="../js/profile.js"></script>
+  </body>
+</html>
